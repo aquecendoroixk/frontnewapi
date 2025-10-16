@@ -1,0 +1,31 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-surface-900 text-slate-200 antialiased m-0;
+  }
+
+  /* Tema Studio (black) */
+  body.theme-studio {
+    background: radial-gradient(1200px 600px at -10% -10%, rgba(59,130,246,0.06), transparent 60%),
+                radial-gradient(1000px 500px at 110% 10%, rgba(34,197,94,0.06), transparent 60%),
+                radial-gradient(800px 400px at 50% 120%, rgba(244,63,94,0.05), transparent 60%),
+                #0a0f1a;
+  }
+
+  body.theme-studio .card-elev {
+    @apply shadow-xl shadow-black/30 ring-1 ring-white/5;
+  }
+}
